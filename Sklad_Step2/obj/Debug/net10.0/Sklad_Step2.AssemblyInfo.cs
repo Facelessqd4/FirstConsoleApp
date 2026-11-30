@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Sklad_Step2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9fea34bb062cb8dc53c034cb5d06570a1e1b351f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4be42ee75291a139ba005c46664c19678e953fb9")]
 [assembly: System.Reflection.AssemblyProductAttribute("Sklad_Step2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Sklad_Step2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
