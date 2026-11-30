@@ -64,14 +64,24 @@ class Program
             }
             TimeSpan idle = ReportDate - issued;
             string mark;
-            if(idle.Days <= 90)
+            if (idle.Days < 0)
             {
-                mark = $" | без выдачи {idle.Days} дн.";
+                mistakes.AppendLine("TimeSpan вывел отрицательное значение разницы времени");
+                mistakes.AppendLine();
+                continue;
             }
             else
             {
-                mark = $" | без выдачи {idle.Days} дн. | залежалась";
+                if(idle.Days <= 90)
+                {
+                    mark = $" | без выдачи {idle.Days} дн.";
+                }
+                else
+                {
+                    mark = $" | без выдачи {idle.Days} дн. | залежалась";
+                }
             }
+
             decimal total = qty * price;
 
             report.AppendLine($"{inv} | {name} | {qty} × {price.ToString("F2", Culture)} = {total.ToString("F2", Culture)} {mark}");
