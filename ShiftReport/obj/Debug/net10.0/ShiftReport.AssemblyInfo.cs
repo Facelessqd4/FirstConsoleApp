@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ShiftReport")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dae4288580afc794c555174b07a4ab7c2f8cdc59")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ad2402b56d9e11493ce4653a034a25269493fc6")]
 [assembly: System.Reflection.AssemblyProductAttribute("ShiftReport")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ShiftReport")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
