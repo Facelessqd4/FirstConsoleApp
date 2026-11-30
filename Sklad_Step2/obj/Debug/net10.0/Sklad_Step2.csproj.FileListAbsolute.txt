@@ -1,0 +1,15 @@
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\bin\Debug\net10.0\Sklad_Step2.exe
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\bin\Debug\net10.0\Sklad_Step2.deps.json
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\bin\Debug\net10.0\Sklad_Step2.runtimeconfig.json
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\bin\Debug\net10.0\Sklad_Step2.dll
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\bin\Debug\net10.0\Sklad_Step2.pdb
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\obj\Debug\net10.0\Sklad_Step2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\obj\Debug\net10.0\Sklad_Step2.AssemblyInfoInputs.cache
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\obj\Debug\net10.0\Sklad_Step2.AssemblyInfo.cs
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\obj\Debug\net10.0\Sklad_Step2.csproj.CoreCompileInputs.cache
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\obj\Debug\net10.0\Sklad_Step2.sourcelink.json
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\obj\Debug\net10.0\Sklad_Step2.dll
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\obj\Debug\net10.0\refint\Sklad_Step2.dll
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\obj\Debug\net10.0\Sklad_Step2.pdb
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\obj\Debug\net10.0\Sklad_Step2.genruntimeconfig.cache
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step2\obj\Debug\net10.0\ref\Sklad_Step2.dll
