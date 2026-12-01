@@ -1,0 +1,16 @@
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\bin\Debug\net10.0\sklad.csv
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\bin\Debug\net10.0\Sklad_Step3.exe
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\bin\Debug\net10.0\Sklad_Step3.deps.json
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\bin\Debug\net10.0\Sklad_Step3.runtimeconfig.json
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\bin\Debug\net10.0\Sklad_Step3.dll
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\bin\Debug\net10.0\Sklad_Step3.pdb
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\obj\Debug\net10.0\Sklad_Step3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\obj\Debug\net10.0\Sklad_Step3.AssemblyInfoInputs.cache
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\obj\Debug\net10.0\Sklad_Step3.AssemblyInfo.cs
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\obj\Debug\net10.0\Sklad_Step3.csproj.CoreCompileInputs.cache
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\obj\Debug\net10.0\Sklad_Step3.sourcelink.json
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\obj\Debug\net10.0\Sklad_Step3.dll
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\obj\Debug\net10.0\refint\Sklad_Step3.dll
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\obj\Debug\net10.0\Sklad_Step3.pdb
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\obj\Debug\net10.0\Sklad_Step3.genruntimeconfig.cache
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\Sklad_Step3\obj\Debug\net10.0\ref\Sklad_Step3.dll
