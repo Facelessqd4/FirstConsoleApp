@@ -1,0 +1,15 @@
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\bin\Debug\net8.0\LabCeh.exe
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\bin\Debug\net8.0\LabCeh.deps.json
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\bin\Debug\net8.0\LabCeh.runtimeconfig.json
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\bin\Debug\net8.0\LabCeh.dll
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\bin\Debug\net8.0\LabCeh.pdb
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\obj\Debug\net8.0\LabCeh.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\obj\Debug\net8.0\LabCeh.AssemblyInfoInputs.cache
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\obj\Debug\net8.0\LabCeh.AssemblyInfo.cs
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\obj\Debug\net8.0\LabCeh.csproj.CoreCompileInputs.cache
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\obj\Debug\net8.0\LabCeh.sourcelink.json
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\obj\Debug\net8.0\LabCeh.dll
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\obj\Debug\net8.0\refint\LabCeh.dll
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\obj\Debug\net8.0\LabCeh.pdb
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\obj\Debug\net8.0\LabCeh.genruntimeconfig.cache
+C:\Users\Facel\OneDrive\Documents\CSharpCourse\FirstConsoleApp\lab_ceh\obj\Debug\net8.0\ref\LabCeh.dll

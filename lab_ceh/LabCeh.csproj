@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>LabCeh</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Включено специально: на шаге 6 компилятор будет предупреждать о возможном null -->
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Решения лежат внутри проекта, но компилироваться не должны:
+         иначе каждый класс окажется объявлен по нескольку раз -->
+    <Compile Remove="solutions/**" />
+  </ItemGroup>
+
+</Project>
