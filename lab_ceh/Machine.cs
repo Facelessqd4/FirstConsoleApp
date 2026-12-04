@@ -1,8 +1,11 @@
+using System.Reflection;
+
 public abstract class Machine
 {
     public string Name{get;}
     public int Wear{get; private set;}
     public MachineStatus Status {get; private set;}
+
     public Machine(string name, int wearPerShift)
     {
         Name = name;
@@ -34,5 +37,14 @@ public abstract class Machine
     {
         Wear = 0;
         Status = MachineStatus.Working;
+    }
+    public void Maintain()
+    {
+        if(Status == MachineStatus.Broken)
+        {
+            throw new MachineBrokenException(Name);
+        }
+        
+        Wear = 0; 
     }
 }

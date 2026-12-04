@@ -1,0 +1,1 @@
+public record MachineEvent(int Day, string MachineName, string Description);
